@@ -16,7 +16,7 @@ class EventoAdmin(admin.ModelAdmin):
 
     @admin.display(description="Disponibles")
     def disponibles (self, obj):
-        return obj.cupos_disponbles()
+        return obj.cupos_disponibles()
     
 @admin.register(Inscripciones)
 class InscripcionesAdmin(admin.ModelAdmin):
